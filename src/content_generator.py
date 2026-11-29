@@ -399,9 +399,9 @@ Study summary: {research_item['caption']}
 Brand voice: {brand_voice}
 Brand context: {brand_context}
 
-Slide A = THE MECHANISM (how/why, 1-2 sentences, ~20-30 words, concrete detail)
-Slide B = MAKE IT TANGIBLE (a specific number or comparison, 1-2 sentences, ~20-30 words)
-Slide C = THE TAKEAWAY (practical + brand tie-in, 1-2 sentences, ~20-30 words)
+Slide A = THE MECHANISM (how/why, 1-2 sentences, ~15-22 words, concrete detail)
+Slide B = MAKE IT TANGIBLE (a specific number or comparison, 1-2 sentences, ~15-22 words)
+Slide C = THE TAKEAWAY (practical + brand tie-in, 1-2 sentences, ~15-22 words)
 
 Respond with ONLY valid JSON, no other text, in exactly this shape:
 {{"slide_a": "...", "slide_b": "...", "slide_c": "..."}}
@@ -438,7 +438,7 @@ Full study summary (paraphrase, never quote): {research_item['caption']}
 Brand voice: {brand_voice}
 Brand context: {brand_context}
 
-Write exactly 3 slides. Each should be 1-2 sentences, roughly 20-30 words —
+Write exactly 3 slides. Each should be 1-2 sentences, roughly 15-22 words —
 tight and punchy, genuinely informative, not vague teasers. This video is
 narrated aloud, so total length matters: keep every slide concise enough
 that the full 5-slide video (including the hook and source citation) lands
@@ -533,11 +533,11 @@ def generate_educational_carousel(research_item: dict, brand_voice: str,
     )
     slide_paths.append(source_path)
 
-    source_narration = (
-        f"Source: {research_item.get('source_title', 'this study')}, "
-        f"published in {research_item.get('source_journal', 'a peer-reviewed journal')} "
-        f"in {research_item.get('source_year', '')}."
-    )
+    # short spoken citation (journal + year); the full study title is still
+    # shown on the source card
+    journal = (research_item.get("source_journal") or "a peer-reviewed journal").strip().rstrip(".")
+    year = str(research_item.get("source_year") or "").strip()
+    source_narration = f"Source: {journal}{', ' + year if year else ''}."
     slide_texts.append(source_narration)
 
     return slide_paths, slide_texts

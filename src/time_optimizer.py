@@ -14,7 +14,7 @@ from pathlib import Path
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "post_timing.json"
 MIN_SAMPLES = 10
 BEST_HOUR_TOLERANCE = 1
-POSTS_PER_DAY = 1
+POSTS_PER_DAY = 2
 
 
 def _load():
@@ -92,7 +92,11 @@ MIN_GAP_HOURS = 4  # don't let multiple daily posts land right next to each othe
 def should_post_now(pillar: str, current_hour_utc: int, check_hours: list,
                       posts_per_day: int = POSTS_PER_DAY) -> bool:
     today_posts = [r for r in _load() if r["pillar"] == pillar and r["date"] == _today_str()]
-    already_posted = len(today_posts)
+    # a scheduled run writes two rows (a "claim" before building, then the
+    # result after posting); manual runs write only the result row
+    claims = sum(1 for r in today_posts if not r.get("post_id"))
+    results = sum(1 for r in today_posts if r.get("post_id"))
+    already_posted = max(claims, results)
     if already_posted >= posts_per_day:
         return False
 
@@ -104,7 +108,16 @@ def should_post_now(pillar: str, current_hour_utc: int, check_hours: list,
     # "last" check-in was skipping whole days.)
     if os.environ.get("TIKTOK_POST_MODE", "draft").lower() != "direct":
         # don't send drafts in the middle of the night (New York time)
-        return 6 <= _local_now().hour < 23
+        hour = _local_now().hour
+        if not (6 <= hour < 23):
+            return False
+        if already_posted == 0:
+            return True
+        # second draft of the day: afternoon/evening, and at least 5 hours
+        # after the first, so the two posts don't compete with each other
+        last_utc = max(r["hour_utc"] for r in today_posts)
+        gap = (current_hour_utc - last_utc) % 24
+        return hour >= 14 and gap >= 5
 
     # The guaranteed-count promise takes priority over spacing — if this is
     # the LAST check of the day and we're still short, post anyway even if
