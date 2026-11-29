@@ -1,0 +1,4 @@
+== honey
+[nature] screened 64 thumbnails; stop=end_turn blocks=['thinking', 'text'] usage=Usage(cache_creation=CacheCreation(ephemeral_1h_input_tokens=0, ephemeral_5m_input_tokens=0), cache_creation_input_tokens=0, cache_read_input_tokens=0, inference_geo='global', input_tokens=6455, output_tokens=2845, output_tokens_details=OutputTokensDetails(thinking_tokens=2684), server_tool_use=None, service_tier='standard', speed='standard') reply: '[4, 5, 2, 10, 9, 7, 8, 13, 3, 1, 6, 11, 45, 38, 39, 42, 64, 51, 57, 59, 61, 60, 14, 16, 47, 48, 46, 34, 37, 43, 40, 35, 41, 53, 44, 36, 49, 52, 54, 55, 22, 17, 24, 25, 19, 27, 29, 30, 20, 18, 21, 28, 32]'
+[nature] screening kept 53/64 clips for 'honey'
+[nature] built honey background: 12 shots, 55.3s, 18.6 MB — clips: 38026182, 37520035, 19147133, 8447287, 11016144, 39445122, 7615786, 33379614, 27792739, 19215339, 12778168, 7281326
