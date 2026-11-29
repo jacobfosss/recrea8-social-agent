@@ -1,0 +1,16 @@
+name: Usage check
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python scripts/usage_check.py
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - run: |
+          git config user.name "social-agent-bot"; git config user.email "actions@users.noreply.github.com"
+          git add content/usage_check.json; git commit -m "Usage check [skip ci]" || exit 0
+          git pull --rebase --autostash && git push
