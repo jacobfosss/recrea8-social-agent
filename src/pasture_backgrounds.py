@@ -133,17 +133,16 @@ def _save_state(state):
 
 
 def next_style() -> str:
-    """'poster' and 'pasture' (nature footage) alternate one-for-one.
-    EDU_STYLE=poster|pasture forces one without touching the rotation."""
+    """Nature footage for every educational video (it consistently out-
+    performed the poster style on TikTok). EDU_STYLE=poster still forces the
+    poster for a one-off."""
     forced = os.environ.get("EDU_STYLE", "").strip().lower()
     if forced in ("poster", "pasture"):
         return forced
     state = _load_state()
-    n = state.get("count", 0)
-    style = "poster" if n % 2 == 0 else "pasture"
-    state["count"] = n + 1
+    state["count"] = state.get("count", 0) + 1
     _save_state(state)
-    return style
+    return "pasture"
 
 
 def pick_theme(topic_text: str = "") -> str:
@@ -349,23 +348,81 @@ def _duration(path) -> float:
 
 
 def _caption_band() -> Path:
-    """Soft, feathered darkening behind the caption area (middle of the
-    frame): invisible as a shape, but keeps cream text readable on skies."""
-    from PIL import Image
+    """One overlay for every frame:
+    - a soft, feathered darkening behind the caption area (middle of the
+      frame) so cream text stays readable on bright skies, and
+    - a small RECREA8 wordmark near the top (cream, gold 8, like the poster),
+      sitting below TikTok's top tabs, so every video is recognizably ours."""
+    from PIL import Image, ImageDraw, ImageFont
     import math
-    path = WORK_DIR / "caption_band.png"
+    path = WORK_DIR / "overlay_v5.png"
     if path.exists():
         return path
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     col = Image.new("L", (1, H))
     for y in range(H):
         a = 0.40 * math.exp(-((y - H * 0.5) ** 2) / (2 * 340 ** 2))
-        col.putpixel((0, y), int(255 * a))
+        a += 0.22 * math.exp(-((y - 300) ** 2) / (2 * 110 ** 2))  # behind the wordmark
+        col.putpixel((0, y), int(255 * min(a, 1)))
     alpha = col.resize((W, H))
-    band = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-    band.putalpha(alpha)
-    band.save(path)
+    over = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    over.putalpha(alpha)
+
+    # the RECREA8 wordmark + gold rule, lifted from the real logo file
+    # (black background keyed out by brightness, so colors stay exact)
+    try:
+        logo = Image.open(ROOT / "content" / "branding" / "logo_mark_black.png").convert("RGB")
+        mark = logo.crop((140, 225, 390, 300))
+        r, g, b = mark.split()
+        from PIL import ImageChops
+        brightest = ImageChops.lighter(ImageChops.lighter(r, g), b)  # gold counts as bright too
+        lum = brightest.point(lambda v: 0 if v < 70 else min(255, int((v - 70) * 255 / 90)))
+        mark = mark.convert("RGBA")
+        mark.putalpha(lum.point(lambda v: int(v * 0.92)))
+        target_w = 250
+        mark = mark.resize((target_w, int(mark.height * target_w / mark.width)), Image.LANCZOS)
+        over.alpha_composite(mark, ((W - target_w) // 2, 250))
+    except Exception as e:
+        print(f"[nature] wordmark skipped: {e}")
+    over.save(path)
     return path
+
+
+# ---------- clip history (no repeats) ----------
+
+HISTORY_PATH = ROOT / "data" / "nature_clip_history.json"
+NO_REPEAT_DAYS = 21
+
+
+def _recent_clip_ids() -> dict:
+    """{clip_id: days_since_used} for clips used in the last few weeks."""
+    import datetime as dt
+    try:
+        rows = json.loads(HISTORY_PATH.read_text())
+    except Exception:
+        return {}
+    today = dt.date.today()
+    out = {}
+    for r in rows:
+        try:
+            age = (today - dt.date.fromisoformat(r["date"])).days
+        except Exception:
+            continue
+        for cid in r.get("ids", []):
+            out[cid] = min(age, out.get(cid, age))
+    return out
+
+
+def _record_clips(theme: str, ids: list):
+    import datetime as dt
+    try:
+        rows = json.loads(HISTORY_PATH.read_text())
+    except Exception:
+        rows = []
+    rows.append({"date": dt.date.today().isoformat(), "theme": theme, "ids": ids})
+    rows = rows[-200:]
+    HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
+    HISTORY_PATH.write_text(json.dumps(rows, indent=1))
 
 
 GRADE = ("scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
@@ -423,18 +480,26 @@ def build_nature_background(scene_audio_paths: list, topic_text: str = ""):
 
         pool = _screen(theme, _candidates(theme))
         order = [SHOT_PATTERN[i % len(SHOT_PATTERN)] for i in range(n_shots)]
+        recent = _recent_clip_ids()
+        fresh = lambda c: recent.get(c["id"], 999) >= NO_REPEAT_DAYS
         used, picks = set(), []
         for shot_type in order:
-            options = [c for c in pool.get(shot_type, []) if c["id"] not in used]
+            options = [c for c in pool.get(shot_type, []) if c["id"] not in used and fresh(c)]
             if not options:  # that shot type ran dry: borrow from the others
                 options = [c for st in ("close", "detail", "wide", "aerial")
-                           for c in pool.get(st, []) if c["id"] not in used]
+                           for c in pool.get(st, []) if c["id"] not in used and fresh(c)]
+            if not options:  # everything was used recently: least-recent first
+                options = sorted([c for st in pool for c in pool[st] if c["id"] not in used],
+                                 key=lambda c: -recent.get(c["id"], 999))
             if not options:
                 print(f"[nature] ran out of approved '{theme}' footage")
                 return None, theme
             pick = options[0] if random.random() < 0.7 else random.choice(options[:4])
             used.add(pick["id"])
             picks.append(pick)
+        repeats = sum(1 for c in picks if not fresh(c))
+        if repeats:
+            print(f"[nature] {repeats} shot(s) reuse footage from the last {NO_REPEAT_DAYS} days")
 
         WORK_DIR.mkdir(parents=True, exist_ok=True)
         tag = random.randint(100000, 999999)
@@ -446,6 +511,7 @@ def build_nature_background(scene_audio_paths: list, topic_text: str = ""):
         OUT_DIR.mkdir(parents=True, exist_ok=True)
         final = OUT_DIR / f"nature_{theme}_{tag}.mp4"
         _assemble(shots, total, final)
+        _record_clips(theme, [c["id"] for c in picks])
         print(f"[nature] built {theme} background: {n_shots} shots, {total:.1f}s, "
               f"{final.stat().st_size / 1e6:.1f} MB — clips: "
               + ", ".join(str(c["id"]) for c in picks))
