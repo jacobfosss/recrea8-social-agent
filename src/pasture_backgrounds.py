@@ -363,18 +363,17 @@ def _caption_band() -> Path:
     """One overlay for every frame:
     - a soft, feathered darkening behind the caption area (middle of the
       frame) so cream text stays readable on bright skies, and
-    - a small RECREA8 wordmark near the top (cream, gold 8, like the poster),
-      sitting below TikTok's top tabs, so every video is recognizably ours."""
+    - a small all-black RECREA8 wordmark in the upper left, below TikTok's
+      top tabs, so every video is recognizably ours."""
     from PIL import Image, ImageDraw, ImageFont
     import math
-    path = WORK_DIR / "overlay_v5.png"
+    path = WORK_DIR / "overlay_v6.png"
     if path.exists():
         return path
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     col = Image.new("L", (1, H))
     for y in range(H):
         a = 0.40 * math.exp(-((y - H * 0.5) ** 2) / (2 * 340 ** 2))
-        a += 0.22 * math.exp(-((y - 300) ** 2) / (2 * 110 ** 2))  # behind the wordmark
         col.putpixel((0, y), int(255 * min(a, 1)))
     alpha = col.resize((W, H))
     over = Image.new("RGBA", (W, H), (0, 0, 0, 255))
@@ -389,11 +388,12 @@ def _caption_band() -> Path:
         from PIL import ImageChops
         brightest = ImageChops.lighter(ImageChops.lighter(r, g), b)  # gold counts as bright too
         lum = brightest.point(lambda v: 0 if v < 70 else min(255, int((v - 70) * 255 / 90)))
-        mark = mark.convert("RGBA")
-        mark.putalpha(lum.point(lambda v: int(v * 0.92)))
-        target_w = 250
+        # all-black wordmark, upper left (Jacob's call, 2026-11-29)
+        mark = Image.new("RGBA", mark.size, (0, 0, 0, 255))
+        mark.putalpha(lum.point(lambda v: int(v * 0.95)))
+        target_w = 230
         mark = mark.resize((target_w, int(mark.height * target_w / mark.width)), Image.LANCZOS)
-        over.alpha_composite(mark, ((W - target_w) // 2, 250))
+        over.alpha_composite(mark, (64, 250))
     except Exception as e:
         print(f"[nature] wordmark skipped: {e}")
     over.save(path)
