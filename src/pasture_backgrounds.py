@@ -112,7 +112,19 @@ THEMES = {
         },
     },
 }
-THEME_ORDER = ["dairy", "honey", "cacao", "vanilla", "mint_greens"]
+THEMES["grains"] = {
+    "label": "grains: wheat, oat and barley fields, sprouting seeds, harvest",
+    "keywords": ["grain", "wheat", "oat", "barley", "rye", "cereal", "sprout",
+                  "germinat", "whole grain", "bran", "seed"],
+    "shots": {
+        "aerial": ["aerial wheat field drone", "drone golden wheat fields", "aerial farmland harvest",
+                    "drone green crop fields"],
+        "wide": ["wheat field wind sunset", "oat field", "barley field", "golden grain field"],
+        "close": ["wheat ears close up", "sprouting seeds", "seed germination", "oats close up"],
+        "detail": ["hand touching wheat field", "grain harvest", "wheat grains macro", "sprouts growing"],
+    },
+}
+THEME_ORDER = ["dairy", "honey", "cacao", "vanilla", "mint_greens", "grains"]
 SHOT_PATTERN = ["aerial", "close", "wide", "detail", "close", "aerial", "detail", "close"]
 
 

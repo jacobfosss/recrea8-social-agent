@@ -257,6 +257,14 @@ def is_usable(item: dict) -> bool:
 
 
 def get_next_unused_item():
+    import os
+    forced = os.environ.get("EDU_PMID", "").strip()
+    if forced:
+        for item in (json.loads(QUEUE_PATH.read_text()) if QUEUE_PATH.exists() else []):
+            if str(item.get("pmid")) == forced and is_usable(item):
+                return dict(item, card_text=clean_part(item["card_text"]),
+                            caption=clean_part(item["caption"]))
+        print(f"[research] EDU_PMID {forced} not found/usable — using the next study")
     if not QUEUE_PATH.exists():
         return None
     queue = json.loads(QUEUE_PATH.read_text())
