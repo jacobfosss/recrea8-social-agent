@@ -1983,5 +1983,95 @@
     "pmid": "42775737",
     "topic": "cacao flavanols cardiovascular health",
     "used": false
+  },
+  {
+    "card_text": "Your kidneys notice what's in your food, too.",
+    "caption": "New research is connecting the dots between common food additives \u2014 like certain phosphorus, sodium, and preservative compounds found in ultra-processed foods \u2014 and long-term kidney health, especially with frequent consumption. It's not about fear, just awareness: whole-food ingredients aren't just a preference, they're one more way to support your body's hardest-working systems. (Pharmaceuticals, 2026)",
+    "source_title": "Food Additives: Emerging Implications for Kidney Health.",
+    "source_journal": "Pharmaceuticals (Basel, Switzerland)",
+    "source_year": "2026",
+    "pmid": "43093275",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Your lungs might care about artificial sweeteners too.",
+    "caption": "New research linked artificial sweetener intake to higher COPD risk, with lab tests showing compounds like neotame triggered inflammation and cell stress in airway tissue. It's early-stage science \u2014 not proof of cause and effect in humans \u2014 but it's another reason we lean on real, whole-food ingredients instead of artificial sweeteners. (FASEB Journal, 2026)",
+    "source_title": "Exploring the Link Between Artificial Sweetener Consumption and COPD: Insights From NHANES Data, Machine Learning, Multi-Omics, and Experimental Validation.",
+    "source_journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "source_year": "2026",
+    "pmid": "43096914",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "Green seaweed: the ocean's next functional food?",
+    "caption": "Early research looked at extracts from edible green seaweed and their potential role in diet-related metabolic health. While promising, this is early-stage science \u2014 not a reason to add seaweed supplements to your routine yet. It does highlight how many whole, real foods (ocean included) may hold untapped nutritional value worth watching. (Marine Drugs, 2026)",
+    "source_title": "Marine-Derived Aqueous Extracts from Edible ",
+    "source_journal": "Marine drugs",
+    "source_year": "2026",
+    "pmid": "43083157",
+    "topic": "artificial sweeteners insulin response",
+    "used": false
+  },
+  {
+    "card_text": "Hidden phosphate additives may be hiding in plain sight.",
+    "caption": "Researchers reviewed how phosphate additives \u2014 common in ultra-processed foods as preservatives and stabilizers \u2014 are absorbed more easily than natural food phosphate, often without showing up on labels. The research focused on chronic kidney disease, where this matters most, but raises a broader point: ingredient lists don't always tell the full story. Worth knowing, not a reason to panic. (Seminars in Nephrology, 2026)",
+    "source_title": "Intestinal Phosphate Absorption and Phosphate Metabolism in Chronic Kidney Disease: Direct and Indirect Toxicity of Phosphate Additives in Ultra-processed Diets.",
+    "source_journal": "Seminars in nephrology",
+    "source_year": "2026",
+    "pmid": "42926175",
+    "topic": "food emulsifiers gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Sprouting seeds: nature's upgrade button.",
+    "caption": "Turns out germination isn't just for grains \u2014 oilseeds go through it too, and researchers found the process actively boosts beneficial plant compounds like antioxidants and healthy fats as the seed \"wakes up.\" It's a reminder that how a food is grown and processed matters, not just what it contains on paper. More to learn here, but promising (Comprehensive Reviews in Food Science and Food Safety, 2026).",
+    "source_title": "Oilseed Germination: Mobilization of Lipids and Lipid-Soluble Bioactive Concomitants for Nutritional Enhancement.",
+    "source_journal": "Comprehensive reviews in food science and food safety",
+    "source_year": "2026",
+    "pmid": "42775557",
+    "topic": "seed oil inflammation research",
+    "used": false
+  },
+  {
+    "card_text": "Your body's fats tell an inflammation story",
+    "caption": "New research looked at omega fatty acid levels and inflammation markers in people with type 2 diabetes, comparing those with different levels of kidney protein loss. Patterns in fatty acids and a specific blood marker lined up with disease severity \u2014 a reminder that the fats we eat are deeply tied to how our bodies manage inflammation. Early findings, not dietary guidance. (Biomolecules, 2026)",
+    "source_title": "The Potential Roles of Omega Fatty Acids, Inflammation and Pre-miR-29c in Diabetic Nephropathy.",
+    "source_journal": "Biomolecules",
+    "source_year": "2026",
+    "pmid": "43089936",
+    "topic": "omega-6 omega-3 ratio inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Your bones are still listening, even in your 20s.",
+    "caption": "Here's something worth noting: researchers in Canada are launching a study to compare how milk, yogurt, and no dairy supplementation affect bone health, body composition, and gut bacteria in young adults. It's still underway \u2014 results aren't in yet \u2014 but it's a good reminder that what we eat now may shape bone strength for decades. We'll be watching for the findings (JMIR Research Protocols, 2026).",
+    "source_title": "Effects of Milk or Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: Protocol for a Three-Arm Parallel-Group Randomized Controlled Trial.",
+    "source_journal": "JMIR research protocols",
+    "source_year": "2026",
+    "pmid": "43096777",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Even hospitals are testing anti-inflammatory eating",
+    "caption": "Researchers in China designed an early anti-inflammatory diet protocol for hospitalized patients recovering from mild acute pancreatitis, testing whether it could safely support healing better than standard feeding. It's a reminder that what we eat plays a real role in inflammation",
+    "source_title": "Early oral anti-inflammatory diet for nutritional management in patients with mild acute pancreatitis: a randomized controlled trial.",
+    "source_journal": "Food & function",
+    "source_year": "2026",
+    "pmid": "43006140",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
+  },
+  {
+    "card_text": "Cocoa isn't just a treat \u2014 it may support your arteries too.",
+    "caption": "A recent meta-analysis looked at cocoa flavanols \u2014 natural compounds in cocoa \u2014 and their effects on blood pressure and vascular function. Researchers found consistent evidence that these flavanols may help support healthy blood vessel function, likely by improving how the endothelium (the blood vessel lining) works. It's a reminder that real cocoa brings more to the table than flavor. (The Journal of Nutrition, Health & Aging, 2026)",
+    "source_title": "Impact of cocoa flavanols on blood pressure and vascular function: an updated systematic review and meta-analysis of randomized controlled trials.",
+    "source_journal": "The journal of nutrition, health & aging",
+    "source_year": "2026",
+    "pmid": "42679502",
+    "topic": "cacao flavanols cardiovascular health",
+    "used": false
   }
 ]
