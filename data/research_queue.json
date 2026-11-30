@@ -2073,5 +2073,35 @@
     "pmid": "42679502",
     "topic": "cacao flavanols cardiovascular health",
     "used": false
+  },
+  {
+    "card_text": "That 9pm craving might be about timing, not willpower.",
+    "caption": "A recent study shifted people's eating window earlier or later in the day and found it changed evening impulsivity \u2014 the urge that often drives late-night snacking. Researchers linked this shift to changes in blood sugar handling and tyrosine, a building block for dopamine. It's early research, but a reminder that when we eat may matter as much as what (Nutrients, 2026).",
+    "source_title": "Clocking Impulses: Mealtime Intervention Shifts Impulsivity, Associated with Glucose Metabolism and Plasma Tyrosine.",
+    "source_journal": "Nutrients",
+    "source_year": "2026",
+    "pmid": "43092981",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "Even \"healthy\" thickeners aren't all created equal.",
+    "caption": "A 2026 mouse study looked at locust bean gum (a common food thickener) and gallstone risk. Interestingly, a lower dose (2%) supported gut bacteria balance better than a higher dose (5%), showing that more isn't always better when it comes to functional ingredients. This is early animal research, not proof of human effects \u2014 but it's a good reminder that ingredient quality and quantity both matter. (Food & Function, 2026)",
+    "source_title": "Effects of locust bean gum on cholesterol gallstones and the gut microbiota in lithogenic diet-fed C57BL/6J mice.",
+    "source_journal": "Food & function",
+    "source_year": "2026",
+    "pmid": "42885676",
+    "topic": "food emulsifiers gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Your handful of walnuts might be doing more than you think.",
+    "caption": "A recent meta-analysis looked at how walnut consumption affects inflammatory markers and adipokines (hormones involved in metabolism) in adults. The findings suggest walnuts may help modulate some of these pathways, though results varied across studies. It's an encouraging sign for this whole-food fat source \u2014 not a cure-all, but one more reason to enjoy them. (Journal of Human Nutrition and Dietetics, 2026)",
+    "source_title": "Effects of Walnut Consumption on Inflammatory Cytokines and Adipokines in Adults: A Systematic Review and Dose-Response Meta-Analysis.",
+    "source_journal": "Journal of human nutrition and dietetics : the official journal of the British Dietetic Association",
+    "source_year": "2026",
+    "pmid": "42947498",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
   }
 ]
