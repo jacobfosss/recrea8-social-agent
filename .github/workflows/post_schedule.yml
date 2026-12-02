@@ -46,7 +46,13 @@ jobs:
   post:
     runs-on: ubuntu-latest
     steps:
+      # ref: main = the LATEST commit when this run actually starts. Without
+      # it, a run that waited in the queue used the repo as it was when it
+      # was triggered, missed the previous run's "study used" update, and
+      # repeated the same script.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

@@ -268,8 +268,17 @@ def get_next_unused_item():
     if not QUEUE_PATH.exists():
         return None
     queue = json.loads(QUEUE_PATH.read_text())
+    # never repeat a study: also skip any item whose title or hook matches
+    # one already used (the weekly refresh can add the same paper twice)
+    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()[:90]
+    used_keys = set()
+    for it in queue:
+        if it.get("used"):
+            used_keys.update({norm(it.get("source_title")), norm(clean_part(it.get("card_text", "")))} - {""})
     for item in queue:
         if item.get("used") or item.get("rejected"):
+            continue
+        if norm(item.get("source_title")) in used_keys or norm(clean_part(item.get("card_text", ""))) in used_keys:
             continue
         if looks_like_refusal(item.get("caption", "")) or looks_like_refusal(item.get("card_text", "")):
             continue
