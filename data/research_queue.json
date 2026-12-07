@@ -2103,5 +2103,125 @@
     "pmid": "42947498",
     "topic": "anti-inflammatory diet clinical trial",
     "used": false
+  },
+  {
+    "card_text": "Early food habits can shape lifelong health patterns.",
+    "caption": "This review looked at how early-life exposure to ultra-processed foods may influence long-term metabolic and behavioral development, drawing on the DOHaD framework that links early environments to later health trajectories. It's a synthesis of existing research, not new data \u2014 but it's a good reminder that what fills little plates early on matters. Whole, recognizable ingredients are a solid place to start. (Jornal de Pediatria, 2026)",
+    "source_title": "Obesogenic environments in early life: ultra-processed foods, behavioral programming and health trajectories.",
+    "source_journal": "Jornal de pediatria",
+    "source_year": "2026",
+    "pmid": "43143111",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Not all \"processed\" foods are created equal.",
+    "caption": "New research on pediatric Crohn's disease found something interesting: while diets higher in ultra-processed foods are linked to increased disease risk in adults, a highly processed medical formula can actually help treat inflammation in kids. The takeaway isn't that processing is simple good-or-bad \u2014 it's that ingredients, dosage, and purpose matter more than a label. It's a good reminder to look past \"processed\" or \"clean\" buzzwords and ask what's actually in your food. (Journal of Inflammation Research, 2026)",
+    "source_title": "Ultra-Processed Foods, Enteral Formula, and Intestinal Inflammation in Pediatric Crohn's Disease: Moving from Processing Labels Toward Causal Interpretation of Dietary Exposures.",
+    "source_journal": "Journal of inflammation research",
+    "source_year": "2026",
+    "pmid": "43122260",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Your eating pattern matters more than any single food.",
+    "caption": "A case-control study in Upper Egypt found that certain overall dietary patterns were linked to higher rates of atherosclerotic cardiovascular disease, while others appeared more protective. It's a good reminder that heart health is shaped by the full pattern of what we eat over time, not one \"good\" or \"bad\" ingredient. (Frontiers in Public Health, 2026)",
+    "source_title": "Empirically derived dietary patterns and atherosclerotic cardiovascular disease in upper Egypt: a case-control study.",
+    "source_journal": "Frontiers in public health",
+    "source_year": "2026",
+    "pmid": "43135801",
+    "topic": "ultra-processed food cardiovascular disease risk",
+    "used": false
+  },
+  {
+    "card_text": "Sweeteners promise a lot. The science? Still mixed.",
+    "caption": "A recent review looked at the most common zero-calorie sweeteners and found the evidence on weight loss and blood sugar control is still mixed and inconsistent across studies. It's a good reminder that \"sugar-free\" doesn't automatically mean better for your body. We just stick with real ingredients we understand \u2014 no asterisks needed. (Voprosy pitaniia, 2026)",
+    "source_title": "[Non-caloric artificial sweeteners: efficacy and safety of use].",
+    "source_journal": "Voprosy pitaniia",
+    "source_year": "2026",
+    "pmid": "43136262",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "A sweetener that may ease blood sugar spikes?",
+    "caption": "Early research suggests D-allulose, a rare natural sugar, may modestly blunt post-meal blood sugar and insulin responses compared to regular sugar. Scientists are studying it as part of a broader theory about healthy aging and metabolic signaling \u2014 but this is early-stage, hypothesis-driven work, not proof of anti-aging effects. Worth watching, not a verdict. (Frontiers in Endocrinology, 2026)",
+    "source_title": "D-allulose as a candidate modulator of nutrient-responsive signaling: the Metabo Quit hypothesis for healthy aging.",
+    "source_journal": "Frontiers in endocrinology",
+    "source_year": "2026",
+    "pmid": "43115254",
+    "topic": "allulose metabolic effects",
+    "used": false
+  },
+  {
+    "card_text": "Your heart might prefer real ingredients over artificial ones.",
+    "caption": "New rat research found that daily aspartame exposure led to measurable heart tissue changes \u2014 more inflammation markers and stress signals in cardiac cells \u2014 while an antioxidant (astaxanthin) helped offset some of that damage. It's early-stage animal data, not proof of human risk at typical intake, but it's another reason we build with whole-food ingredients instead of artificial sweeteners. (Journal of Molecular Histology, 2026)",
+    "source_title": "Astaxanthin attenuates aspartame-induced cardiac injury and is associated with changes in inflammatory and BAX/BCL2-related markers in rats 'astaxanthin attenuates aspartame-induced cardiac injury'.",
+    "source_journal": "Journal of molecular histology",
+    "source_year": "2026",
+    "pmid": "43133064",
+    "topic": "aspartame health effects research",
+    "used": false
+  },
+  {
+    "card_text": "Young adults, old habits: a nutrition gap worth noticing.",
+    "caption": "New research looked at how young adults in the UAE are eating as fast-paced, Westernized food patterns take hold \u2014 and found real gaps between current habits and nutrient needs, plus questions about long-term sustainability. It's a reminder that what's convenient isn't always what fuels us best. Small, whole-food choices still matter, wherever you live (Frontiers in Nutrition, 2026).",
+    "source_title": "From nutrient adequacy to sustainable diets: dietary intake patterns of young adults in the United Arab Emirates.",
+    "source_journal": "Frontiers in nutrition",
+    "source_year": "2026",
+    "pmid": "43140562",
+    "topic": "added sugar chronic disease risk",
+    "used": false
+  },
+  {
+    "card_text": "Your kidneys might be quietly keeping score.",
+    "caption": "New research is flagging ultra-processed foods as a growing concern for kidney health, with higher intake linked to poorer kidney function. The science is still developing and doesn't prove cause and effect \u2014 but it's another reminder that what's *in* your food matters. Real ingredients your body recognizes are always a solid bet. (Asian Biomedicine, 2026)",
+    "source_title": "Ultra-processed foods: a hidden threat to kidney health.",
+    "source_journal": "Asian biomedicine : research, reviews and news",
+    "source_year": "2026",
+    "pmid": "43116314",
+    "topic": "added sugar chronic disease risk",
+    "used": false
+  },
+  {
+    "card_text": "That bright yellow dye has a name \u2014 Yellow 5.",
+    "caption": "A new animal study found that tartrazine (Yellow 5), a common synthetic food dye, was linked to hormonal, oxidative, and reproductive tissue changes in female rats at both low and high doses over 30 days. It's a rat study, not a human one, so it doesn't prove the same happens in people \u2014 but it's a reason we skip artificial dyes and stick to real, recognizable ingredients. (Journal of Biochemical and Molecular Toxicology, 2026)",
+    "source_title": "Multidimensional Assessment of Tartrazine-Induced Reproductive Toxicity: A Study of Oxidative Stress, Inflammation, Apoptosis, and DNA Integrity in Female Wistar Rats.",
+    "source_journal": "Journal of biochemical and molecular toxicology",
+    "source_year": "2026",
+    "pmid": "43146976",
+    "topic": "artificial food dye health effects",
+    "used": false
+  },
+  {
+    "card_text": "Real food compounds, studied for stress protection.",
+    "caption": "In this animal study, researchers found that natural ingredients \u2014 including wheat germ oil, propolis, and ginseng \u2014 helped protect kidney and heart tissue from alcohol-related oxidative stress in rats. It's early, lab-based research, not proof of human benefit, but it adds to a growing body of science on how whole-food compounds support the body's natural defense systems. (Applied Biochemistry and Biotechnology, 2026)",
+    "source_title": "Natural Bioactive Formulation Mitigates Ethanol-Induced Nephrocardiac Injury via Suppression of Oxidative Stress and Modulation of TGF-\u03b2/VEGF/IL-5/HO-1 Signaling with Emerging Anti-Fibrotic Related Mechanism.",
+    "source_journal": "Applied biochemistry and biotechnology",
+    "source_year": "2026",
+    "pmid": "43142488",
+    "topic": "seed oil inflammation research",
+    "used": false
+  },
+  {
+    "card_text": "Your gut bacteria need real food too, not just calories.",
+    "caption": "A new study found that a 6-week all-liquid, calorie-restricted diet shifted gut bacteria away from fiber-loving, butyrate-producing microbes toward ones that break down your gut's own mucus lining \u2014 even though the shakes were carb-heavy. The changes reversed a week after the diet ended. It's a reminder that whole-food fiber matters for gut health, not just hitting your macros (bioRxiv, 2026).",
+    "source_title": "A 6-week all-liquid caloric restriction diet reduced abundance of some butyrate-producing bacteria while increasing abundance of mucin-degrading bacteria.",
+    "source_journal": "bioRxiv : the preprint server for biology",
+    "source_year": "2026",
+    "pmid": "43134546",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Your gut works hard when your body overheats.",
+    "caption": "New research looked at whether a polyphenol-rich sugarcane extract could help reduce bacterial DNA that shows up in the blood after intense exercise in the heat \u2014 a known stress response called exertional-heat stress. Early findings suggest plant polyphenols may support the gut barrier during tough training. It's a small, early study \u2014 not proof you need supplements \u2014 but it's a good reminder that whole-food plant compounds matter for recovery. (Frontiers in Nutrition, 2026)",
+    "source_title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress.",
+    "source_journal": "Frontiers in nutrition",
+    "source_year": "2026",
+    "pmid": "43129838",
+    "topic": "whole foods gut microbiome",
+    "used": false
   }
 ]
