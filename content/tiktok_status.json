@@ -5,15 +5,15 @@
     "http": 200,
     "body": {
       "data": {
-        "status": "PUBLISH_COMPLETE",
         "publicaly_available_post_id": [
           7716741014110686477
-        ]
+        ],
+        "status": "PUBLISH_COMPLETE"
       },
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "2026120822455841B33071E0F1C629DB86"
+        "log_id": "202612082249151DBC370174EA322A274E"
       }
     }
   },
@@ -31,7 +31,7 @@
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "202612082245589B054FD14CA0E72A1C50"
+        "log_id": "202612082249151DBC370174EA322A2756"
       }
     }
   },
@@ -46,7 +46,7 @@
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "20261208224558AB5E496A5396A62AAC70"
+        "log_id": "202612082249157734EB8D06E52E2A48F8"
       }
     }
   },
@@ -61,7 +61,7 @@
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "2026120822455894E509F83CC8832A1E07"
+        "log_id": "20261208224916F14CBFEE39506729A8AC"
       }
     }
   }
