@@ -1,9 +1,6 @@
 {
-  "tier": null,
-  "character_count": null,
-  "character_limit": null,
-  "next_character_count_reset_unix": null,
-  "status": null,
-  "error": 401,
-  "text": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_i"
+  "v2_status": 401,
+  "v2_error": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission voices_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"db5a3e8ed82a0bbf93a1f9614cc8c89c\"}}",
+  "v1_status": 401,
+  "v1_error": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission voices_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"fd147ee49480cd6f9700bac81890fff5\"}}"
 }
