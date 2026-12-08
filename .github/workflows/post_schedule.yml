@@ -128,6 +128,7 @@ jobs:
           git add data/research_queue.json 2>/dev/null || true
           git add data/educational_style.json 2>/dev/null || true
           git add data/nature_clip_history.json 2>/dev/null || true
+          git add -A content/previews 2>/dev/null || true
 
           if ! git diff --cached --quiet; then
             git commit -m "Update posted log / timing data [skip ci]"

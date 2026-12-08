@@ -122,6 +122,25 @@ def _build_tiktok_video(content):
     )
 
 
+def _save_preview(video_path):
+    """Keeps a small 720p copy of each finished video in content/previews/
+    (committed by the workflow), so it can be watched or shared even if
+    TikTok's inbox notification never shows up. Only the newest 14 are kept."""
+    import subprocess
+    try:
+        out_dir = ROOT / "content" / "previews"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        out = out_dir / (Path(video_path).stem + "_preview.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video_path),
+                        "-vf", "scale=720:-2", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
+                        "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out)], check=True)
+        for old in sorted(out_dir.glob("*_preview.mp4"), key=lambda p: p.stat().st_mtime)[:-14]:
+            old.unlink()
+        print(f"[preview] saved {out.name} ({out.stat().st_size / 1e6:.1f} MB)")
+    except Exception as e:
+        print(f"[preview] skipped: {e}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
@@ -178,6 +197,7 @@ def main():
         try:
             tiktok_video_path = _build_tiktok_video(content)
             print(f"[tiktok] built narrated video: {tiktok_video_path}")
+            _save_preview(tiktok_video_path)
         except Exception as e:
             print(f"[tiktok] video build FAILED: {e}")
 
