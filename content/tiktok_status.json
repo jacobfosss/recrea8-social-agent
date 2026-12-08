@@ -1,0 +1,71 @@
+[
+  {
+    "date": "2026-12-07",
+    "hour_utc": 14,
+    "http": 200,
+    "body": {
+      "data": {
+        "publicaly_available_post_id": [
+          7716740073269579021
+        ],
+        "status": "PUBLISH_COMPLETE"
+      },
+      "error": {
+        "code": "ok",
+        "message": "",
+        "log_id": "2026120822295172F6C2941B0CDC28752B"
+      }
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "hour_utc": 22,
+    "http": 200,
+    "body": {
+      "data": {
+        "publicaly_available_post_id": [
+          7716741014110686477
+        ],
+        "status": "PUBLISH_COMPLETE"
+      },
+      "error": {
+        "code": "ok",
+        "message": "",
+        "log_id": "2026120822295136F9EFC34F50E72913F4"
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "hour_utc": 14,
+    "http": 200,
+    "body": {
+      "data": {
+        "publicaly_available_post_id": [
+          7717038956650515743
+        ],
+        "status": "PUBLISH_COMPLETE"
+      },
+      "error": {
+        "code": "ok",
+        "message": "",
+        "log_id": "2026120822295157DD989ABEF2DB2907B4"
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "hour_utc": 22,
+    "http": 200,
+    "body": {
+      "data": {
+        "status": "SEND_TO_USER_INBOX"
+      },
+      "error": {
+        "code": "ok",
+        "message": "",
+        "log_id": "2026120822295157DD989ABEF2DB2907C5"
+      }
+    }
+  }
+]
