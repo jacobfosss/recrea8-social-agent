@@ -20,7 +20,7 @@ import requests
 GENERATED_DIR = Path(__file__).resolve().parent.parent / "content" / "generated" / "voiceover"
 
 ELEVENLABS_API_URL = "https://api.elevenlabs.io/v1/text-to-speech"
-DEFAULT_ELEVENLABS_VOICE_ID = "Q0Et7LOU7VpeoeCRQAVS"  # Derek - Fun & Energetic
+DEFAULT_ELEVENLABS_VOICE_ID = "7nK5gJXpXlMIl8o8Me4J"  # "Jacob" — Jacob Foss's own Instant Voice Clone (from 2026-12-08)
 # Confirmed real ElevenLabs parameter (0.7-1.2 range, default 1.0). Slightly
 # above default tightens pacing/reduces the gap between sentences — the
 # "Derek pauses too long" feedback.
