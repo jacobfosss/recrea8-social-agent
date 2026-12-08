@@ -1,37 +1,19 @@
 [
   {
     "date": "2026-12-07",
-    "hour_utc": 14,
-    "http": 200,
-    "body": {
-      "data": {
-        "publicaly_available_post_id": [
-          7716740073269579021
-        ],
-        "status": "PUBLISH_COMPLETE"
-      },
-      "error": {
-        "code": "ok",
-        "message": "",
-        "log_id": "2026120822295172F6C2941B0CDC28752B"
-      }
-    }
-  },
-  {
-    "date": "2026-12-07",
     "hour_utc": 22,
     "http": 200,
     "body": {
       "data": {
+        "status": "PUBLISH_COMPLETE",
         "publicaly_available_post_id": [
           7716741014110686477
-        ],
-        "status": "PUBLISH_COMPLETE"
+        ]
       },
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "2026120822295136F9EFC34F50E72913F4"
+        "log_id": "2026120822455841B33071E0F1C629DB86"
       }
     }
   },
@@ -49,7 +31,7 @@
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "2026120822295157DD989ABEF2DB2907B4"
+        "log_id": "202612082245589B054FD14CA0E72A1C50"
       }
     }
   },
@@ -64,7 +46,22 @@
       "error": {
         "code": "ok",
         "message": "",
-        "log_id": "2026120822295157DD989ABEF2DB2907C5"
+        "log_id": "20261208224558AB5E496A5396A62AAC70"
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "hour_utc": 22,
+    "http": 200,
+    "body": {
+      "data": {
+        "status": "SEND_TO_USER_INBOX"
+      },
+      "error": {
+        "code": "ok",
+        "message": "",
+        "log_id": "2026120822455894E509F83CC8832A1E07"
       }
     }
   }
