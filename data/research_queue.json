@@ -2223,5 +2223,125 @@
     "pmid": "43129838",
     "topic": "whole foods gut microbiome",
     "used": false
+  },
+  {
+    "card_text": "Your gut might notice the difference between real and ultra-processed.",
+    "caption": "New research suggests ultra-processed foods may affect more than just calories \u2014 they could influence gut bacteria in ways that impact inflammation and metabolism. The science is still early and mostly observational, but it adds another reason to lean toward whole, recognizable ingredients when you can. Food matrix matters, not just nutrition labels. (Molecular and Cellular Endocrinology, 2026)",
+    "source_title": "Gut Microbiota as a Potential Mediator of Ultra-Processed Food-Induced Metabolic Dysfunction: A narrative review.",
+    "source_journal": "Molecular and cellular endocrinology",
+    "source_year": "2026",
+    "pmid": "43180055",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "What kids eat shapes more than we think.",
+    "caption": "New research reviewed how ultra-processed foods show up in kids' diets \u2014 anywhere from 18% to 68% of daily calories depending on where they live. Higher intake is linked to lower diet quality and weight gain, though scientists still can't say UPFs alone cause it. Simple takeaway: more whole foods, fewer processed fillers, is a reasonable goal \u2014 not a guarantee. (Nutrients, 2026)",
+    "source_title": "Ultra-Processed Foods and Childhood Obesity: A Critical Narrative Review of Epidemiological Evidence, Biological Pathways, and Intervention Strategies.",
+    "source_journal": "Nutrients",
+    "source_year": "2026",
+    "pmid": "43175014",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Not all plant-based is created equal.",
+    "caption": "New research suggests it's not just about avoiding ultra-processed foods \u2014 the overall quality of your plant-based choices matters just as much, if not more. A diet full of whole fruits, vegetables, and grains showed different health associations than one leaning on processed plant foods, even within the same \"plant-based\" label. A good reminder to look past labels and check what's actually in your food. (European Heart Journal, 2026)",
+    "source_title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death.",
+    "source_journal": "European heart journal",
+    "source_year": "2026",
+    "pmid": "43181251",
+    "topic": "ultra-processed food cardiovascular disease risk",
+    "used": false
+  },
+  {
+    "card_text": "What touches your food can matter as much as what's in it.",
+    "caption": "A large French study linked contaminants from food processing and packaging \u2014 like PFAS, acrylamide, and flame retardants \u2014 to higher rates of hypertension, type 2 diabetes, and cardiovascular disease. It's observational, so it shows association, not proof of cause. Still, it's a reminder that ingredients and packaging both matter. (PLoS Medicine, 2026)",
+    "source_title": "Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Sant\u00e9 cohort.",
+    "source_journal": "PLoS medicine",
+    "source_year": "2026",
+    "pmid": "43147790",
+    "topic": "ultra-processed food cardiovascular disease risk",
+    "used": false
+  },
+  {
+    "card_text": "Not all carbs fight ketosis equally.",
+    "caption": "New research looked at whether different types of carbohydrates affect how MCT oil (like caprylic acid, C8) supports ketone production. The idea: not all carbs may blunt this effect the same way. It's an early, single-study finding \u2014 not a reason to overhaul your diet \u2014 but an interesting piece of the ketogenesis puzzle (Lipids in Health and Disease, 2026).",
+    "source_title": "Influence of nutritionally relevant carbohydrates on ketogenic effect induced by caprylic acid (C8:0) in humans: a randomized controlled double-blind single-center study in healthy adults (C8arbo II).",
+    "source_journal": "Lipids in health and disease",
+    "source_year": "2026",
+    "pmid": "43161878",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "How you cook your starches may matter more than you think",
+    "caption": "A mouse study found that boiling, baking, and frying rice starch \u2014 versus leaving it unprocessed \u2014 raised blood sugar and disrupted gut barrier function, each cooking method through different biological pathways. It's early animal research, not a human verdict on carbs, but it's a compelling reminder that preparation method is part of the nutrition equation. (Food Research International, 2027)",
+    "source_title": "Thermally treated starch-based diets impact glucose homeostasis in mice: Mechanistic insights into intestinal barrier dysfunction and metabolic disruption.",
+    "source_journal": "Food research international (Ottawa, Ont.)",
+    "source_year": "2027",
+    "pmid": "43143380",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "Allulose: sweet taste, but where does it go in the body?",
+    "caption": "New research tracked allulose after people ate it \u2014 about 80% was excreted in urine within 24 hours, with only minor changes to a few other sugar compounds detected. That suggests minimal systemic metabolism, supporting its use as a lower-calorie sweetener. It's a small trial (nine people), so more research will help confirm these patterns \u2014 but it's a promising early look at how allulose behaves in the body (Molecular Nutrition & Food Research, 2026).",
+    "source_title": "Biokinetic Behavior of Allulose in Humans and Its Effects on Circulating Sugar Profiles: The AlBi Trial.",
+    "source_journal": "Molecular nutrition & food research",
+    "source_year": "2026",
+    "pmid": "43168112",
+    "topic": "allulose metabolic effects",
+    "used": false
+  },
+  {
+    "card_text": "Not all sweeteners are created equal \u2014 even in mice.",
+    "caption": "A new mouse study compared lactitol to erythritol, sucralose, and inulin on a high-fat diet. Lactitol stood out \u2014 linked to less weight gain, improved insulin response, and shifts in gut bacteria that boosted beneficial short-chain fatty acids. It's early animal research, not proof for humans, but it's a reminder that how we sweeten food can matter beyond just calories. (Journal of Agricultural and Food Chemistry, 2026)",
+    "source_title": "Lactitol Alleviates High-Fat Diet-Induced Obesity and Metabolic Dysfunction Associated with Gut Microbiota Remodeling and Intestinal Barrier-Related Responses.",
+    "source_journal": "Journal of agricultural and food chemistry",
+    "source_year": "2026",
+    "pmid": "43125115",
+    "topic": "sucralose gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Wheat isn't just a carb \u2014 it's architecture",
+    "caption": "New research shows wheat's structure matters as much as its nutrients. The way bran, starch, and gluten are physically arranged affects how quickly we digest it and absorb its compounds \u2014 and processing methods like milling or sourdough fermentation can change that structure significantly. A good reminder: how food is made is as important as what's in it (Food & Function, 2026).",
+    "source_title": "Nutritional impact of wheat on human health.",
+    "source_journal": "Food & function",
+    "source_year": "2026",
+    "pmid": "43183219",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Your gut doesn't care about hype \u2014 it cares about the matrix.",
+    "caption": "New research reviewed how fermented plant foods (think kimchi, tempeh, miso) affect gut bacteria \u2014 and it's more nuanced than \"probiotics = good.\" Fermentation can increase or decrease beneficial fiber content depending on the process, and most food pairings work complementarily, not synergistically. The science is promising but still early. (Foods, 2026)",
+    "source_title": "Plant-Based Fermented Foods for Developing Gut Microbiome-Based Therapies: Prebiotics, Probiotics, Synbiotics and Postbiotics.",
+    "source_journal": "Foods (Basel, Switzerland)",
+    "source_year": "2026",
+    "pmid": "43177551",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Your plate might influence inflammation at the gene level.",
+    "caption": "A 2026 trial looked at whether the MIND diet \u2014 and adding sesame cake, rich in polyphenols \u2014 affected two inflammation-related genes (CD40, STAT4) in people with rheumatoid arthritis. Early findings suggest food patterns may interact with inflammatory pathways, but this is early-stage research in a specific condition, not a general eating prescription. Food quality still matters. (European Journal of Nutrition, 2026)",
+    "source_title": "The impact of MIND diet with and without sesame cake supplementation on CD40 and STAT4 gene expression in patients with rheumatoid arthritis: A 2\u2009\u00d7\u20092 factorial randomized controlled trial.",
+    "source_journal": "European journal of nutrition",
+    "source_year": "2026",
+    "pmid": "43171010",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
+  },
+  {
+    "card_text": "Tomato paste: small food, surprisingly good mood notes.",
+    "caption": "In a crossover trial, healthy adults who ate tomato paste daily reported better quality of life and fewer depressive symptoms than when they didn't. It's one study, in healthy people, over a short period \u2014 not proof tomatoes treat anything. But it's a nice reminder that simple, whole foods can be part of feeling good, not just eating well (European Journal of Nutrition, 2026).",
+    "source_title": "Tomato consumption improves quality of life and may reduce depressive symptoms: a randomized crossover trial in healthy adults.",
+    "source_journal": "European journal of nutrition",
+    "source_year": "2026",
+    "pmid": "43170831",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
   }
 ]
