@@ -880,5 +880,19 @@
     "hour_utc": 22,
     "post_id": "v_inbox_file~v2.7720397940891748383",
     "engagement_score": null
+  },
+  {
+    "pillar": "educational",
+    "date": "2026-12-18",
+    "hour_utc": 14,
+    "post_id": null,
+    "engagement_score": null
+  },
+  {
+    "pillar": "educational",
+    "date": "2026-12-18",
+    "hour_utc": 14,
+    "post_id": "v_inbox_file~v2.7720658338618378253",
+    "engagement_score": null
   }
 ]
