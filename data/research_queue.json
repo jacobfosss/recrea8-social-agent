@@ -2343,5 +2343,105 @@
     "pmid": "43170831",
     "topic": "anti-inflammatory diet clinical trial",
     "used": false
+  },
+  {
+    "card_text": "Your gut keeps score, even when symptoms don't show.",
+    "caption": "New research followed relatives of Crohn's patients and found that eating more ultra-processed food wasn't linked to actually developing the disease. But it was tied to lower gut microbial diversity and other subtle biomarker shifts \u2014 a reminder that \"no diagnosis\" doesn't always mean \"no effect.\" Whole food, real ingredients, still make sense. (Gut Microbes, 2026)",
+    "source_title": "Ultra-processed food intake, Crohn's disease risk, and associated multi-omic profiles in first-degree relatives.",
+    "source_journal": "Gut microbes",
+    "source_year": "2026",
+    "pmid": "43158598",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Your skin might notice what's on your plate, too.",
+    "caption": "New research reviewing 20 studies found that diets higher in ultra-processed foods were linked to more active and new cases of psoriasis, while Mediterranean-style eating patterns were associated with milder severity. These are associations, not proof of cause \u2014 but it's another reason whole-food choices matter beyond just how you feel day to day. Diet should complement medical treatment, not replace it. (Frontiers in Nutrition, 2026)",
+    "source_title": "Diet quality and food processing in psoriasis: Mediterranean, DASH, plant-based patterns, and ultra-processed foods.",
+    "source_journal": "Frontiers in nutrition",
+    "source_year": "2026",
+    "pmid": "43151512",
+    "topic": "ultra-processed food inflammation",
+    "used": false
+  },
+  {
+    "card_text": "Not all nitrates are created equal \u2014 source matters.",
+    "caption": "New research looked at how nitrate and nitrite from natural sources (like leafy greens) versus processed foods relate to early artery changes in young adults. Early findings suggest the source may matter more than the total amount. It's one study, not a verdict \u2014 but it's a good reminder that where your nutrients come from is worth paying attention to. (Nutrition, 2026)",
+    "source_title": "Association of total and source-specific dietary nitrate and nitrite with subclinical atherosclerosis in young adults.",
+    "source_journal": "Nutrition journal",
+    "source_year": "2026",
+    "pmid": "43206900",
+    "topic": "ultra-processed food cardiovascular disease risk",
+    "used": false
+  },
+  {
+    "card_text": "Not all red meat is created equal \u2014 context matters.",
+    "caption": "A new research review looked at how unprocessed red meat and processed meat each relate to heart and metabolic health. The takeaway: processed meat shows more consistent risk signals, while unprocessed red meat's impact seems more mixed and dependent on overall diet and what it's replacing. It's a reminder that the full dietary pattern matters more than any single food (Current Atherosclerosis Reports, 2026).",
+    "source_title": "Unprocessed Red Meat and Processed Meat and Cardiometabolic Risk: A Review of the Evidence and Mechanisms.",
+    "source_journal": "Current atherosclerosis reports",
+    "source_year": "2026",
+    "pmid": "43187840",
+    "topic": "ultra-processed food cardiovascular disease risk",
+    "used": false
+  },
+  {
+    "card_text": "Sleep, blood sugar, and food are more connected than you'd think.",
+    "caption": "A recent trial looked at women with type 2 diabetes and insomnia symptoms, testing a modified version of the MIND diet (rich in leafy greens, berries, whole grains, and healthy fats). Those following it saw improvements in quality of life and markers of inflammation and oxidative stress. It's one study in a specific group, but it adds to the growing case that what's on your plate can ripple into how you feel and sleep (BMC Endocrine Disorders, 2026).",
+    "source_title": "Effects of the modified MIND diet on oxidative stress, inflammation, and quality of life in women with type 2 diabetes and insomnia symptoms: a randomized controlled trial.",
+    "source_journal": "BMC endocrine disorders",
+    "source_year": "2026",
+    "pmid": "43199923",
+    "topic": "diet quality systemic inflammation biomarkers",
+    "used": false
+  },
+  {
+    "card_text": "Not all sweeteners behave the same in the body.",
+    "caption": "Lab research on heart cells found erythritol (a common sugar alcohol) sped up electrical conduction in cardiac cell cultures more than glucose or an experimental sweetener blend did. It's early-stage cell research, not a human health claim \u2014 but it's a reminder to pay attention to which sweeteners show up in your food. (International Journal of Molecular Sciences, 2026)",
+    "source_title": "Comparative Cardiotoxicity Screening of Erythritol Versus an Innovative Sweetener Matrix in Cardiomyocyte Cultures.",
+    "source_journal": "International journal of molecular sciences",
+    "source_year": "2026",
+    "pmid": "43176061",
+    "topic": "artificial sweeteners food health effects",
+    "used": false
+  },
+  {
+    "card_text": "Colorful plants, sharper minds \u2014 the science is brewing.",
+    "caption": "Researchers pooled years of long-term studies on adults 50+ and found that phytochemicals \u2014 the polyphenols and carotenoids in colorful fruits, veggies, and plants \u2014 may support brain health through several pathways, including blood flow and inflammation. It's early-stage synthesis work, not a prescription, but it's another reason to keep eating the rainbow. (Alzheimer's & Dementia, 2026)",
+    "source_title": "Abstract Supplement: Public Health.",
+    "source_journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "source_year": "2026",
+    "pmid": "43215923",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Eggs shift your gut microbiome \u2014 here's what that actually means",
+    "caption": "A new RCT found that regular egg consumption changed the composition of participants' gut bacteria \u2014 but didn't affect microbial diversity, inflammation markers, or decision-making. A good reminder: whole foods can influence your gut in measurable ways, even when the downstream effects (like brain or immune impact) aren't yet clear. Science takes time \u2014 and nuance matters. (The American Journal of Clinical Nutrition, 2026)",
+    "source_title": "Egg consumption modulates gut microbiome composition, but not diversity, decision-making, or inflammation, in healthy adults: a randomized controlled trial.",
+    "source_journal": "The American journal of clinical nutrition",
+    "source_year": "2026",
+    "pmid": "43198786",
+    "topic": "whole foods gut microbiome",
+    "used": false
+  },
+  {
+    "card_text": "Small molecule, big questions about how we fuel movement.",
+    "caption": "New research looked at whether six weeks of PQQ (a compound tied to mitochondrial function) changed how recreational basketball players burned fuel during exercise. The study focused on aerobic metabolism and oxygen use \u2014 an area still being explored in humans. It's an interesting piece of the metabolism puzzle, not a verdict on performance gains. (Journal of the International Society of Sports Nutrition, 2026)",
+    "source_title": "Effects of six weeks of Pyrroloquinoline quinone supplementation on exercise substrate utilization, resting metabolism, and metabolomic profiles in recreational basketball players: a randomized placebo-controlled trial.",
+    "source_journal": "Journal of the International Society of Sports Nutrition",
+    "source_year": "2026",
+    "pmid": "43180924",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
+  },
+  {
+    "card_text": "Breakfast isn't just a meal\u2014it's a body temperature cue.",
+    "caption": "New research found that what breakfast skippers eat\u2014specifically carbs and caffeine\u2014actually shifted their core body temperature patterns throughout the day, compared to skipping breakfast entirely. It's a small but interesting reminder that breakfast composition may influence more than energy levels. The study didn't look at long-term health outcomes, so consider it a first step in understanding breakfast's wider effects (Nutrition, 2026).",
+    "source_title": "Effects of breakfast consumption of carbohydrates and caffeine on core body temperature profiles: a randomized controlled trial in habitual breakfast-skipping young adults.",
+    "source_journal": "Nutrition journal",
+    "source_year": "2026",
+    "pmid": "43155771",
+    "topic": "anti-inflammatory diet clinical trial",
+    "used": false
   }
 ]
